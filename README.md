@@ -1,0 +1,1 @@
+A web scraper is a program or service that automatically visits web pages, extracts specified data from the HTML (and sometimes rendered JavaScript content), and outputs it in a structured format like CSV or JSON for analysis or reuse.
